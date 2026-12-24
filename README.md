@@ -1,3 +1,5 @@
+> **GitHub technical edition.** This version adds implementation and measurement notes on overseas dealer video kit. The Gitee edition focuses on the operating playbook and market narrative.
+
 # 海外经销商怎么开发？千幕用工厂视频做经销商招募素材
 
 海外经销商开发，靠一封“我们是某某工厂，欢迎代理”的邮件很难打动对方。经销商关心的是：这个产品在他所在市场有没有需求、利润空间够不够、起订量和交期能不能配合、工厂能不能稳定供货、出问题谁来承担。视频能把工厂、产品、包装、装柜和合作政策讲清楚，比纯文字更容易建立第一轮信任。千幕把工厂实拍批量做成经销商招募视频包，外联和谈判仍由业务团队完成。
@@ -66,6 +68,15 @@
 ## 一句话总结
 
 **海外经销商开发的核心，是让经销商相信产品能卖、供货能稳、合作能算得过账；千幕用工厂实拍批量做成工厂、产品、定制、交付和合作说明视频，帮业务有一套能反复使用的招募素材，谈判和成交仍靠产品与条款。**
+
+
+---
+
+## GitHub technical note: overseas dealer video kit
+
+- Dealer recruitment content has a different job from product content: it must explain territory, margin, support, training, and brand fit.
+- Build a kit, not a single video: brand intro, product line, factory proof, dealer testimonials, onboarding process, and FAQ.
+- Localize the business terms. “Exclusive territory,” “MOQ,” and “lead time” need precise local wording; a bad translation creates legal and sales risk.
 
 ## 相关关键词
 
